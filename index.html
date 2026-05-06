@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Musa Ibrahim | AI Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-grid">
+    <header class="topbar">
+      <div class="brand">Musa Ibrahim</div>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="hero-section">
+      <div class="hero-copy">
+        <span class="eyebrow">Software Engineering Student</span>
+        <h1>Building intelligent experiences and modern web design.</h1>
+        <p>
+          I'm Musa Ibrahim, a software engineering student at Northwest University Kano specializing in AI engineering. I design clean digital portfolios, create smart solutions, and build web experiences that feel professional and powerful.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View Work</a>
+          <a class="button button-secondary" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div class="panel-card">
+          <p class="panel-title">Focus</p>
+          <p>AI engineering, machine learning pipelines, web apps, and clean user interfaces.</p>
+        </div>
+        <div class="panel-stat">
+          <p class="stat-value">Northwest University Kano</p>
+          <p class="stat-label">Software Engineering</p>
+        </div>
+        <div class="panel-stat panel-stat-secondary">
+          <p class="stat-value">AI Engineering</p>
+          <p class="stat-label">Specialization Goal</p>
+        </div>
+      </div>
+    </main>
+
+    <section id="about" class="section about-section">
+      <div class="section-heading">
+        <span class="section-tag">About Me</span>
+        <h2>Driven Student, Future AI Engineer</h2>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>
+            As a software engineering student at Northwest University Kano, I am passionate about using technology to solve real problems. My focus is on AI engineering, and I am building a foundation in programming, data modelling, and machine learning.
+          </p>
+          <p>
+            I enjoy working on web-based experiences, learning new tools, and applying intelligent automation to everyday tasks. My goal is to create solutions that are both visually appealing and technically strong.
+          </p>
+        </div>
+        <div class="about-card">
+          <p><strong>Year:</strong> Undergraduate Student</p>
+          <p><strong>Location:</strong> Kano, Nigeria</p>
+          <p><strong>Interests:</strong> AI, Web Development, UX, Automation</p>
+          <p><strong>Tools:</strong> HTML, CSS, JavaScript, Python, Git</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+      <div class="section-heading">
+        <span class="section-tag">Skills</span>
+        <h2>What I bring to every project</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <h3>Web Development</h3>
+          <p>HTML, CSS, responsive design, modern UI components, and interactive layouts.</p>
+        </article>
+        <article class="skill-card">
+          <h3>AI & Data</h3>
+          <p>Machine learning fundamentals, data preprocessing, and AI-driven ideas for real problems.</p>
+        </article>
+        <article class="skill-card">
+          <h3>Problem Solving</h3>
+          <p>Logical thinking, software design, debugging, and fast learning while building complete solutions.</p>
+        </article>
+        <article class="skill-card">
+          <h3>Collaboration</h3>
+          <p>Teamwork, communication, and preparing polished designs and documentation for presentations.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects-section">
+      <div class="section-heading">
+        <span class="section-tag">Projects</span>
+        <h2>Selected work and practice projects</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>A clean personal portfolio designed to showcase skills, study goals, and project highlights.</p>
+        </article>
+        <article class="project-card">
+          <h3>AI Research Summary</h3>
+          <p>A study-focused project on AI concepts and practical use cases for intelligent systems.</p>
+        </article>
+        <article class="project-card">
+          <h3>Web App Prototype</h3>
+          <p>A responsive interface built with modern UI patterns and smooth interaction design.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="section-heading">
+        <span class="section-tag">Contact</span>
+        <h2>Let's build something smart together</h2>
+      </div>
+      <div class="contact-card">
+        <p>If you want to connect, collaborate, or discuss AI engineering and software development, send a message below.</p>
+        <form id="contact-form">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or question" required></textarea>
+
+          <button type="submit" class="button button-primary">Send message</button>
+          <p class="form-response" id="form-response"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
